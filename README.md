@@ -1,2 +1,2 @@
 
-I am a junior student of Computer Science and Technology at [Hangzhou Dianzi University](https://www.hdu.edu.cn/).
+I’m an algorithm engineer at [BrainCo](https://github.com/BrainCoTech), where I specialize in post-training models for dexterous robotic hands.
